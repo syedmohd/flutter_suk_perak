@@ -10,7 +10,7 @@ class MyApp extends StatelessWidget {
         home: Scaffold(
           appBar: AppBar(
             backgroundColor: Colors.red,
-            title: Text('Demo'),
+            title: Text('Demo One'),
           ),
           body: Center(
               child: RawMaterialButton(
